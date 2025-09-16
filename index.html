@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet"
+    />
+    <title>Os segredos do Paraná</title>
+</head>
+<body>
+    <main>
+        <!-- Início da Aventura -->
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.webp" alt="" />
+            <p>
+                Você é um jovem explorador, cheio de curiosidade e coragem, pronto para viver uma grande aventura no coração do Paraná...
+            </p>
+            <button class="btn-proximo" data-proximo="1">Curitiba</button>
+            <button class="btn-proximo" data-proximo="2">Lapa</button>
+        </div>
+
+        <!-- Capítulo 1: Curitiba -->
+        <div class="passo" id="passo-1">
+            <p>
+                Você chega em Curitiba, a capital do Paraná... Escolha seu caminho:
+            </p>
+            <button class="btn-proximo" data-proximo="A">Ir com o primeiro grupo</button>
+            <button class="btn-proximo" data-proximo="B">Ir com o guia</button>
+        </div>
+
+        <!-- Capítulo 1: Lapa -->
+        <div class="passo" id="passo-2">
+            <p>
+                Na Lapa, você descobre a história da cidade e encontra um mapa secreto em um livro antigo...
+            </p>
+            <button class="btn-proximo" data-proximo="B1.1">Seguir o mapa e tentar encontrar o tesouro perdido</button>
+            <button class="btn-proximo" data-proximo="B1.2">Continuar explorando a Lapa e seus arredores históricos</button>
+        </div>
+
+        <!-- Capítulo 2A -->
+        <div class="passo" id="passo-A">
+            <img src="img/jardim-botanico.png" alt="imagem exploração jardim">
+            <p>
+                Você visita o Jardim Botânico e o Museu Oscar Niemeyer... Encontra uma carta misteriosa.
+            </p>
+            <button class="btn-proximo" data-proximo="A1">Seguir para o sul em direção às Cataratas do Iguaçu</button>
+            <button class="btn-proximo" data-proximo="A2">Ignorar a carta e continuar explorando Curitiba</button>
+        </div>
+
+        <!-- Capítulo 2B -->
+        <div class="passo" id="passo-B">
+            <p>
+                Você prova pratos típicos no Mercado Municipal e recebe um convite para visitar a Lapa.
+            </p>
+            <button class="btn-proximo" data-proximo="B1">Aceitar o convite e seguir para a Lapa</button>
+            <button class="btn-proximo" data-proximo="B2">Explorar o Parque Tanguá</button>
+        </div>
+
+        <!-- Capítulo 3A1 -->
+        <div class="passo" id="passo-A1">
+            <p>
+                Você chega às Cataratas do Iguaçu e ouve sobre um portal escondido na mata.
+            </p>
+            <button class="btn-proximo" data-proximo="A1.1">Procurar o portal secreto</button>
+            <button class="btn-proximo" data-proximo="A1.2">Aproveitar as cataratas normalmente</button>
+        </div>
+
+        <!-- Capítulo 3A2 -->
+        <div class="passo" id="passo-A2">
+            <p>
+                No Parque Barigüi, um indígena Guarani o convida para um ritual tradicional ao entardecer.
+            </p>
+            <button class="btn-proximo" data-proximo="A2.1">Participar do ritual</button>
+            <button class="btn-proximo" data-proximo="A2.2">Visitar o Parque Nacional de Superagüi</button>
+        </div>
+
+        <!-- Capítulo 3B1 -->
+        <div class="passo" id="passo-B1">
+            <p>
+                Na Lapa, você encontra um livro antigo com um mapa secreto para um tesouro escondido.
+            </p>
+            <button class="btn-proximo" data-proximo="B1.1">Buscar o tesouro</button>
+            <button class="btn-proximo" data-proximo="B1.2">Explorar mais da história da cidade</button>
+        </div>
+
+        <!-- Capítulo 3B2 -->
+        <div class="passo" id="passo-B2">
+            <p>
+                No Parque Tanguá, um artista mostra uma pintura do Parque Nacional de Superagüi e te convida a conhecê-lo.
+            </p>
+            <button class="btn-proximo" data-proximo="B2.1">Viajar até o Superagüi</button>
+            <button class="btn-proximo" data-proximo="B2.2">Ficar em Curitiba</button>
+        </div>
+
+        <!-- Finais -->
+
+        <!-- Final: Cataratas e o portal -->
+        <div class="passo" id="passo-A1.1">
+            <p>
+                Você encontra o portal escondido nas matas próximas às Cataratas do Iguaçu. Ao atravessá-lo, é levado para uma realidade onde as forças da natureza dominam tudo. Sua jornada agora é mística e cheia de descobertas sobrenaturais.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Curtir as Cataratas -->
+        <div class="passo" id="passo-A1.2">
+            <p>
+                Você aproveita a beleza das Cataratas do Iguaçu nos lados brasileiro e argentino. A conexão com a natureza é profunda e inesquecível.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Ritual Indígena -->
+        <div class="passo" id="passo-A2.1">
+            <p>
+                Durante o ritual indígena, você sente uma profunda conexão espiritual com a terra e os ancestrais da região. Sua visão do mundo muda para sempre.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Parque Nacional de Superagüi -->
+        <div class="passo" id="passo-A2.2">
+            <p>
+                Você explora o Parque Nacional de Superagüi e se encanta com sua biodiversidade. Um refúgio natural mágico que ficará para sempre na memória.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Tesouro da Lapa -->
+        <div class="passo" id="passo-B1.1">
+            <img src="img/cavernas-lapa.jpg" alt="encontrando tesouro nas cavernas">
+            <p>
+                Você encontra o tesouro escondido nas cavernas da Lapa, mas decide doá-lo para preservar a história local. Você se torna uma figura importante na valorização da cultura paranaense.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Histórias da Lapa -->
+        <div class="passo" id="passo-B1.2">
+            <p>
+                Você continua explorando a Lapa e aprende mais sobre a resistência paranaense. A história da cidade inspira sua futura carreira como historiador.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Superagüi -->
+        <div class="passo" id="passo-B2.1">
+            <p>
+                Você viaja até o Parque Nacional de Superagüi e encontra um paraíso escondido. A experiência te transforma em um defensor da natureza.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+        <!-- Final: Vida em Curitiba -->
+        <div class="passo" id="passo-B2.2">
+            <p>
+                Você decide ficar em Curitiba e se envolve cada vez mais com a cultura local. Com o tempo, torna-se um guia turístico apaixonado, compartilhando suas aventuras e ajudando visitantes a descobrirem os segredos do Paraná.
+            </p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
